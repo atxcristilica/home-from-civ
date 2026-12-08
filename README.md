@@ -13,7 +13,7 @@ A weekly overview of how Sarah and Alara get home from the Lycée International 
 - School lines 26S and 27S, and line 11 departures from the gare routière (`SCHOOL`, `L11`).
 - `morning()` picks the way to school for a start time (editable on each card): walk to Moulins for the 26S or 27S, Icilà from Chemin des Ribes to Les Trucs plus line 11, a car drop at Collège du Rouret plus line 11, or the car all the way. It leaves home as late as possible and prefers options with nothing to book.
 - `route()` picks the trip home for a finishing time: school bus and walk first, then line 11 + Icilà, then line 11 + car pick-up at Collège du Rouret, then a car pick-up at the CIV.
-- Week letters alternate A/B over school weeks, starting with week B on 30 November 2026; holidays are skipped.
+- Week letters alternate A/B over school weeks, starting with week B on 7 December 2026; holidays are skipped.
 
 ## Icilà marks and shared changes
 

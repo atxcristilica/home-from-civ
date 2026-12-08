@@ -225,7 +225,7 @@ function amIcilaHTML(p,key){
 }
 
 /* ---- dates and week letters ---- */
-let cfg={anchorMonday:"2026-11-30",anchorLetter:"B",holidays:[["2026-12-19","2027-01-03"]]};
+let cfg={anchorMonday:"2026-12-07",anchorLetter:"B",holidays:[["2026-12-19","2027-01-03"]]};
 const iso=d=>d.toISOString().slice(0,10);
 const parse=s=>{const[y,mo,dd]=s.split("-").map(Number);return new Date(Date.UTC(y,mo-1,dd))};
 const addD=(d,n)=>new Date(d.getTime()+n*864e5);
